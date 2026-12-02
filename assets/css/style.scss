@@ -1,0 +1,18 @@
+---
+---
+
+@import "jekyll-theme-cayman";
+
+/* ヘッダーの上下の余白 */
+.page-header {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* PCなどの広い画面では、少し余白を多めにする */
+@include large {
+  .page-header {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
