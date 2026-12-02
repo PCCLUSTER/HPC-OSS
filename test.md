@@ -34,7 +34,7 @@ PCクラスタおよび高性能並列システムの利用においては、ミ
 
 # 過去に実施したイベント
 <details markdown="1">
-<summary>（クリックで情報を表示）</summary>
+<summary>（クリックで情報の表示を切り替え）</summary>
 - 2025年3月11日 [PCCC HPC-OSS普及部会 ワークショップ「アプリ開発者のためのアクセラレータプログラミング最新情報」（東大、柏キャンパス）](https://pccluster.github.io/HPC-OSS/events/20260311_kashiwa)
 - 2025年1月 [PCCC HPC OSS ワークショップ in 九州大学](https://www.pccluster.org/ja/event/2025/01/250127-hpc-oss-ws.html){:target="_blank"}
 - 2024年2月 [PCCC AI/HPC OSS活用ワークショップ](https://www.pccluster.org/ja/event/2024/01/240205-ws-AI-HPC-OSS.html){:target="_blank"}
@@ -48,9 +48,9 @@ PCクラスタおよび高性能並列システムの利用においては、ミ
 - 2020年9月 [HPCオープンソースソフトウェア普及部会ワークショップ「HPCクラスタシステムにおける電力マネージメント最前線」](https://www.pccluster.org/ja/event/2020/07/200904-event.html){:target="_blank"}
 </details>
 
+----
 
-
-* [過去の情報はこちらから]({{ site.baseurl }}/legacy)
+* [過去の部会活動の情報はこちらから]({{ site.baseurl }}/legacy)
 
 ----
 
