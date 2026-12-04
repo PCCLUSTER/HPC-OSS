@@ -14,9 +14,12 @@ PCクラスタおよび高性能並列システムの利用においては、ミ
 * 講習会等の参加・アナウンスについては正会員を優先する
 * HPC研究者・HPC環境提供者は正会員であるかどうかは問わない。規格について検討を行う部会や技術討論会の参加者については、会員であるかどうかは問わない。
 
-<!-- # 開催予定のイベント -->
+# 開催予定のイベント
+- 2027年3月29日 PCCC Open OnDemand ワークショップ（九大、伊都キャンパス）
 
 # 過去に実施したイベント
+<details markdown="1">
+<summary>（クリックで情報の表示を切り替え）</summary>
 - 2025年3月11日 [PCCC HPC-OSS普及部会 ワークショップ「アプリ開発者のためのアクセラレータプログラミング最新情報」（東大、柏キャンパス）](https://pccluster.github.io/HPC-OSS/events/20260311_kashiwa)
 - 2025年1月 [PCCC HPC OSS ワークショップ in 九州大学](https://www.pccluster.org/ja/event/2025/01/250127-hpc-oss-ws.html){:target="_blank"}
 - 2024年2月 [PCCC AI/HPC OSS活用ワークショップ](https://www.pccluster.org/ja/event/2024/01/240205-ws-AI-HPC-OSS.html){:target="_blank"}
@@ -28,8 +31,26 @@ PCクラスタおよび高性能並列システムの利用においては、ミ
 - 2021年9月 [HPCオープンソースソフトウェア普及部会ワークショップ「高性能数値計算ライブラリLexADV」](https://www.pccluster.org/ja/event/2020/07/200904-event.html){:target="_blank"}
 - 2021年8月 [Arm HPCプラットフォーム・ワークショップ](https://www.pccluster.org/ja/event/2021/08/210826-event-armWS.html){:target="_blank"}
 - 2020年9月 [HPCオープンソースソフトウェア普及部会ワークショップ「HPCクラスタシステムにおける電力マネージメント最前線」](https://www.pccluster.org/ja/event/2020/07/200904-event.html){:target="_blank"}
+</details>
 
-* [過去の情報はこちらから]({{ site.baseurl }}/legacy)
+# HPCイベントカレンダー
+（できるだけ確認をとって掲載していますが、情報の更新が遅れていることなどもあるかもしれません。ご了承ください。）
+
+<div class="calendar-wrap">
+<iframe src="https://calendar.google.com/calendar/embed?src=21b128afba467e2b1361b14e679fd806b1bb174c3f0353e40eea25875122a3da%40group.calendar.google.com&ctz=Asia%2FTokyo" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+</div>
+
+<style>
+  .calendar-wrap { position: relative; width: 100%; padding-bottom: 75%; }
+  .calendar-wrap iframe {
+    position: absolute; top: 0; left: 0;
+    width: 100%; height: 100%; border: 0;
+  }
+</style>
+
+----
+
+* [過去の部会活動の情報はこちらから]({{ site.baseurl }}/legacy)
 
 ----
 
